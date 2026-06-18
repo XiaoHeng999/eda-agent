@@ -1,0 +1,6 @@
+[submodule "atopile"]
+	path = atopile
+	url = https://gitcode.com/gh_mirrors/at/atopile.git
+[submodule "tscircuit"]
+	path = tscircuit
+	url = https://github.com/tscircuit/tscircuit.git
